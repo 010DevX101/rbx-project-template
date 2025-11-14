@@ -1,0 +1,11 @@
+{
+	"languageMode": "strict",
+	"aliases": {
+		"Controllers": "Shared/Controllers",
+		"Services": "Server/Services",
+		"Modules": "Shared/Modules",
+		"Packages": "../Packages/",
+    "ServerPackages": "../ServerPackages/",
+		"Assets": "Shared/Assets"
+	}
+}

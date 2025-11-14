@@ -1,0 +1,33 @@
+{
+  "name": "rbx-project-template",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "Shared": {
+        "$path": "src/Shared",
+				"Packages": {
+					"$path": {
+						"optional": "Packages"
+					}
+				}
+      }
+    },
+    "ServerScriptService": {
+      "Server": {
+        "$path": "src/Server"
+      },
+			"Packages": {
+				"$path": {
+					"optional": "ServerPackages"
+				}
+			}
+    },
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "Client": {
+          "$path": "src/Client"
+        }
+      }
+    }
+  }
+}

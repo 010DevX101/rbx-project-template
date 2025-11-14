@@ -1,0 +1,19 @@
+# Project place file
+/*.rbxlx
+
+# Roblox Studio lock files
+/*.rbxlx.lock
+/*.rbxl.lock
+
+# Compiled code for Studio
+dist/
+
+# Sourcemap
+**/sourcemap.json
+
+# Packages
+Packages/
+ServerPackages/
+
+# Blink network files
+**/Network.luau

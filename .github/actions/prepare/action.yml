@@ -1,0 +1,21 @@
+name: Prepare
+description: Prepares the environment for subsequent jobs by installing dependencies and setting up necessary tools.
+inputs:
+  install_packages:
+    description: Whether to install Wally packages
+    required: false
+    default: 'false'
+  GITHUB_TOKEN:
+    description: GitHub token for accessing private repositories
+    required: true
+runs:
+  using: composite
+  steps:
+    - name: Install Rokit
+      uses: CompeyDev/setup-rokit@v0.1.2
+      with:
+        token: ${{ inputs.GITHUB_TOKEN }}
+    - name: Install Wally Packages
+      shell: sh
+      if: ${{ inputs.install_packages == 'true' }}
+      run: sh scripts/install_packages.sh
