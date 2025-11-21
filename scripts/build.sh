@@ -1,9 +1,8 @@
 #!/bin/sh
-
 set -e
 
 # If Packages aren't installed, install them.
-if [ ! -d "Packages" || ! -d "ServerPackages" ]; then
+if [[ ! -d "Packages" || ! -d "ServerPackages" ]]; then
     sh scripts/install_packages.sh
 fi
 

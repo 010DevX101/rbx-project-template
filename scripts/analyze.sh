@@ -1,7 +1,7 @@
 #!/bin/sh
 set -e
 
-if [ ! -d "Packages" || ! -d "ServerPackages" ]; then
+if [[ ! -d "Packages" || ! -d "ServerPackages" ]]; then
     sh scripts/install_packages.sh
 fi
 
