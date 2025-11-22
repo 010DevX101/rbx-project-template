@@ -19,7 +19,7 @@ jobs:
           install_packages: 'true'
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Analyze
-        run: lune run scripts/lib/analyze
+        run: lune run scripts/analyze
   lint:
     name: Lint
     runs-on: ubuntu-latest
