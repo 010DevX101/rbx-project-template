@@ -19,7 +19,7 @@ jobs:
           install_packages: 'true'
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Analyze
-        run: sh scripts/analyze.sh
+        run: lune run scripts/lib/analyze
   lint:
     name: Lint
     runs-on: ubuntu-latest
@@ -29,8 +29,7 @@ jobs:
         with:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Lint
-        run: |
-          selene src/
+        run: selene src/
   style:
     name: Style
     runs-on: ubuntu-latest

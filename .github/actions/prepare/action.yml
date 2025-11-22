@@ -18,4 +18,4 @@ runs:
     - name: Install Wally Packages
       shell: sh
       if: ${{ inputs.install_packages == 'true' }}
-      run: sh scripts/install_packages.sh
+      run: lune run scripts/lib/installPackages
